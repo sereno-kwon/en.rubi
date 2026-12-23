@@ -1,0 +1,21 @@
+name: Fetch product images
+# data/*.json 이 바뀌면 상품 이미지를 받아 images/ 에 커밋합니다.
+on:
+  push:
+    branches: [main]
+    paths: ['data/*.json', 'tools/fetch_images.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - run: python tools/fetch_images.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet && echo "no changes" || { git commit -m "상품 이미지 추가"; git pull --rebase; git push; }

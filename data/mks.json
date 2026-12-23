@@ -1,0 +1,2363 @@
+{
+ "brand": "MKS",
+ "imageBase": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/",
+ "updated": "2026-12-23",
+ "groups": [
+  [
+   "flat",
+   "Flat and platform"
+  ],
+  [
+   "cage",
+   "Sylvan and cage"
+  ],
+  [
+   "ezy",
+   "Quick release"
+  ],
+  [
+   "folding",
+   "Folding"
+  ],
+  [
+   "track",
+   "Track"
+  ],
+  [
+   "clipless",
+   "Clipless"
+  ],
+  [
+   "clips",
+   "Clips and straps"
+  ],
+  [
+   "tools",
+   "Adapters and tools"
+  ],
+  [
+   "outdoor",
+   "Sylvan Works outdoor"
+  ]
+ ],
+ "products": [
+  {
+   "group": "flat",
+   "slug": "orbiter",
+   "name": "Orbiter",
+   "desc": [
+    "New for spring 2026, and the lightest and thinnest pedal MKS makes in its size. A newly developed spindle keeps the stack height between 5.6 and 11.8 mm.",
+    "Eleven pins and a gentle concave hold the shoe in place. The rotation is slightly damped on purpose, so the pedal is where you left it when you put your foot back down off-road. The body has no gaps for mud to collect in."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "101.8 × 104 mm"
+    ],
+    [
+     "Weight",
+     "344 g per pair"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Pins",
+     "11 per side, replaceable"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1318",
+     "src": "7dca5b8e25f77.png",
+     "name": "Silver",
+     "image": "images/mks/orbiter-silver.jpg"
+    },
+    {
+     "id": "1319",
+     "src": "8cc40410ee8f1.png",
+     "name": "Black",
+     "image": "images/mks/orbiter-black.jpg"
+    },
+    {
+     "id": "1320",
+     "src": "e570462749134.png",
+     "name": "Astral Blue",
+     "image": "images/mks/orbiter-astral-blue.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "aurora",
+   "name": "Aurora",
+   "desc": [
+    "Aluminium plates are pressed several times into a wave, like the northern lights. The platform is generous, yet the pair weighs 344 g.",
+    "Evenly spaced teeth and a concave profile grip everyday shoes. It looks at home on road, touring, off-road and city bikes alike, and MKS supplies every part for repair."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "92 × 95 mm"
+    ],
+    [
+     "Weight",
+     "344 g per pair"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1139",
+     "src": "932ff6c992251.png",
+     "name": "Silver",
+     "image": "images/mks/aurora-silver.jpg"
+    },
+    {
+     "id": "1140",
+     "src": "771f09cfa7042.png",
+     "name": "Black",
+     "image": "images/mks/aurora-black.jpg"
+    },
+    {
+     "id": "1141",
+     "src": "ab67b3ad01737.png",
+     "name": "Purple / Silver",
+     "image": "images/mks/aurora-purple-silver.jpg"
+    },
+    {
+     "id": "1321",
+     "src": "a3b39666946c8.jpg",
+     "name": "Turquoise",
+     "image": "images/mks/aurora-turquoise.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "xc-iii",
+   "name": "XC-III",
+   "desc": [
+    "A descendant of the 1980s SunTour XC-II, the original bear trap. MKS made the first one, and rebuilt it from the old drawings together with Blue Lug in Tokyo.",
+    "The platform is wider and the toothed cage has been redrawn for today’s mountain, BMX, fixed-gear and commuter bikes."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "100 × 90 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "567",
+     "src": "a0d3b224d99e8.jpg",
+     "name": "Black",
+     "image": "images/mks/xc-iii-black.jpg"
+    },
+    {
+     "id": "568",
+     "src": "080df2da3e96e.jpg",
+     "name": "Silver",
+     "image": "images/mks/xc-iii-silver.jpg"
+    },
+    {
+     "id": "1134",
+     "src": "994209fb9df45.png",
+     "name": "Purple",
+     "image": "images/mks/xc-iii-purple.jpg"
+    },
+    {
+     "id": "1135",
+     "src": "e626f94892115.png",
+     "name": "Green",
+     "image": "images/mks/xc-iii-green.jpg"
+    },
+    {
+     "id": "1136",
+     "src": "6ef7315cf5818.png",
+     "name": "Orange",
+     "image": "images/mks/xc-iii-orange.jpg"
+    },
+    {
+     "id": "1137",
+     "src": "4d8d6c0708ba3.png",
+     "name": "Blue",
+     "image": "images/mks/xc-iii-blue.jpg"
+    },
+    {
+     "id": "1138",
+     "src": "cbc6539bc4dbc.png",
+     "name": "Red",
+     "image": "images/mks/xc-iii-red.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "bm-7",
+   "name": "BM-7",
+   "desc": [
+    "Born in 1979, a fixture of 1980s BMX, and reissued in 2012. A single aluminium cage wraps the body, with a saw-tooth edge and a slight dip that centres the foot.",
+    "Since the reissue it has become a standard on fixed-gear bikes in Japan."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "98 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Spindle",
+     "Chromoly"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "575",
+     "src": "5c666eba3ee9a.jpg",
+     "name": "Black",
+     "image": "images/mks/bm-7-black.jpg"
+    },
+    {
+     "id": "1259",
+     "src": "dc4e3997beb51.jpg",
+     "name": "Silver",
+     "image": "images/mks/bm-7-silver.jpg"
+    },
+    {
+     "id": "571",
+     "src": "e64c080f374ab.jpg",
+     "name": "Copper",
+     "image": "images/mks/bm-7-copper.jpg"
+    },
+    {
+     "id": "572",
+     "src": "a61d7decae5f9.jpg",
+     "name": "Gold",
+     "image": "images/mks/bm-7-gold.jpg"
+    },
+    {
+     "id": "573",
+     "src": "a74fa8468385c.jpg",
+     "name": "Blue",
+     "image": "images/mks/bm-7-blue.jpg"
+    },
+    {
+     "id": "574",
+     "src": "a6e5b50cc7034.jpg",
+     "name": "Red",
+     "image": "images/mks/bm-7-red.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "allways",
+   "name": "Allways",
+   "desc": [
+    "Designed to be the one pedal for any road and any season. Large moulded lugs share a thin, wide platform with replaceable stainless pins, so it grips in the wet without chewing up the sole.",
+    "It also takes wide toe straps, which makes it a good fixed-gear pedal."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "84 × 110 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Pins",
+     "Stainless, replaceable"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "609",
+     "src": "b85ed201f5142.jpg",
+     "name": "Black",
+     "image": "images/mks/allways-black.jpg"
+    },
+    {
+     "id": "610",
+     "src": "ba2338cba2385.jpg",
+     "name": "Silver",
+     "image": "images/mks/allways-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "pretzel",
+   "name": "Pretzel",
+   "desc": [
+    "The Gamma body with curved die-cast pieces added to widen it, hence the name. Each side carries eight steel pins for dirt and rain.",
+    "The middle is 23 mm thick and the pinned edge 28 mm, so the foot settles into the centre. Reflectors are fitted."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 114 mm"
+    ],
+    [
+     "Pins",
+     "8 steel M4 per side"
+    ],
+    [
+     "Reflectors",
+     "Included"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "631",
+     "src": "8c1f73d9ed637.jpg",
+     "name": "Black",
+     "image": "images/mks/pretzel-black.jpg"
+    },
+    {
+     "id": "632",
+     "src": "eed1eb514b3e3.jpg",
+     "name": "Silver",
+     "image": "images/mks/pretzel-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "gamma",
+   "name": "Gamma",
+   "desc": [
+    "Designed with Rivendell in the United States, where it is nicknamed the Grip Monarch. It follows the Lambda and keeps its long, narrow shape, but swaps the dimples for replaceable pins.",
+    "The length supports the foot wherever you place it, and the narrow width leaves plenty of clearance in corners."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "78 × 118 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Pins",
+     "Replaceable"
+    ],
+    [
+     "Reflectors",
+     "Included"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "633",
+     "src": "5e7e474a8b0a1.jpg",
+     "name": "Black",
+     "image": "images/mks/gamma-black.jpg"
+    },
+    {
+     "id": "634",
+     "src": "f2b8002080be5.jpg",
+     "name": "Silver",
+     "image": "images/mks/gamma-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "lambda",
+   "name": "Lambda",
+   "desc": [
+    "A long, double-sided platform designed with Rivendell Bicycle Works, who sell it as the Grip King. It supports the whole foot, boots included.",
+    "Instead of pins it has round dimples, like the suckers of an octopus. They hold the sole and are kinder to your shins."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "78 × 119 mm"
+    ],
+    [
+     "Weight",
+     "420 g per pair"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Reflectors",
+     "Included"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "635",
+     "src": "fb29218f8029e.jpg",
+     "name": "Black",
+     "image": "images/mks/lambda-black.jpg"
+    },
+    {
+     "id": "636",
+     "src": "6b17062d9fd93.jpg",
+     "name": "Silver",
+     "image": "images/mks/lambda-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "compact",
+   "name": "Compact",
+   "desc": [
+    "The lightest pedal MKS makes. Its low, flat body is machined in one piece from extruded aluminium.",
+    "One sealed bearing and a bushing shrug off knocks and need no maintenance. A natural fit for minivelos, folding bikes and city bikes."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "75 × 67 mm"
+    ],
+    [
+     "Weight",
+     "233 g per pair"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Also available",
+     "With Ezy quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "588",
+     "src": "7225a2836714b.jpg",
+     "name": "Black",
+     "image": "images/mks/compact-black.jpg"
+    },
+    {
+     "id": "589",
+     "src": "52a3ebd3e0012.jpg",
+     "name": "Grey",
+     "image": "images/mks/compact-grey.jpg"
+    }
+   ]
+  },
+  {
+   "group": "flat",
+   "slug": "urban-platform",
+   "name": "Urban Platform",
+   "desc": [
+    "A single-sided platform in the line of the French Lyotard pedals of the 1950s to 1970s. Tap the large tab at the back with your toe and the pedal turns to meet your shoe.",
+    "The inner ridge is slightly raised to keep the shoe off the crank. It looks its best on steel frames, vintage road bikes and randonneurs."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "80 × 69 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Toe clips",
+     "Full and half clips fit"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "606",
+     "src": "6b2eff369dd05.jpg",
+     "name": "Black",
+     "image": "images/mks/urban-platform-black.jpg"
+    },
+    {
+     "id": "607",
+     "src": "208ffff546512.jpg",
+     "name": "Silver",
+     "image": "images/mks/urban-platform-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "sylvan-touring",
+   "name": "Sylvan Touring",
+   "desc": [
+    "The widest pedal in the Sylvan family, which MKS has made since 1979. There is room to move your feet about and spread the load over a long day.",
+    "The recipe has not changed in over forty years: a die-cast body, a cold-forged spindle and bearings adjusted by hand. Every part is available as a spare."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 63 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Sides",
+     "Double"
+    ],
+    [
+     "Toe clips",
+     "Yes"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "615",
+     "src": "1d41b6c1e6e74.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-touring-black.jpg"
+    },
+    {
+     "id": "616",
+     "src": "f411d5ed93f10.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-touring-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "sylvan-stream",
+   "name": "Sylvan Stream",
+   "desc": [
+    "The smallest of the Sylvan family, sized for minivelos, randonneurs and classic road bikes. Its teeth hold the shoe without biting it.",
+    "Like every Sylvan since 1979 it has a die-cast body, a cold-forged spindle and bearings adjusted by hand, with every part available as a spare."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "79 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Sides",
+     "Double"
+    ],
+    [
+     "Toe clips",
+     "Yes"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "613",
+     "src": "9cfbced67b7af.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-stream-black.jpg"
+    },
+    {
+     "id": "614",
+     "src": "c6d64bd7f477a.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-stream-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "sylvan-touring-next",
+   "name": "Sylvan Touring Next",
+   "desc": [
+    "The Sylvan Touring silhouette with everything inside renewed. Sealed cartridge bearings lower the resistance and end the maintenance, and the pair is 53 g lighter than the original.",
+    "The plates are bolted rather than riveted, so they can be replaced. Body and spindle are chromed to a mirror finish that resists salt and water."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 63 mm"
+    ],
+    [
+     "Weight",
+     "338 g per pair"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Sides",
+     "Double"
+    ],
+    [
+     "Cage plates",
+     "Bolted, replaceable"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior, both sides or left only"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "627",
+     "src": "b00fcae3cedcf.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-touring-next-black.jpg"
+    },
+    {
+     "id": "628",
+     "src": "007d790751851.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-touring-next-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "sylvan-stream-next",
+   "name": "Sylvan Stream Next",
+   "desc": [
+    "The smallest Sylvan, rebuilt to a higher specification. The classic outline stays, while sealed cartridge bearings and a lower stack height make it turn and feel better.",
+    "The pair is 25 g lighter than the original. The plates are bolted and replaceable, and the chrome is polished like a mirror."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "79 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Sides",
+     "Double"
+    ],
+    [
+     "Cage plates",
+     "Bolted, replaceable"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior, both sides or left only"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "621",
+     "src": "61569caf9328c.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-stream-next-black.jpg"
+    },
+    {
+     "id": "622",
+     "src": "9386e730c5cb8.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-stream-next-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "promenade",
+   "name": "Promenade",
+   "desc": [
+    "The classic cage pedal, redrawn. Formed aluminium plates bolt to the body and bring the pair to 305 g, about 40 g less than a Sylvan Stream.",
+    "Broad, low teeth and rounded corners hold the shoe without marking it. A good middle size for city riding, touring and minivelos."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "85 × 64 mm"
+    ],
+    [
+     "Weight",
+     "305 g per pair"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Toe clips",
+     "Yes"
+    ],
+    [
+     "Cage plates",
+     "Replaceable"
+    ],
+    [
+     "Also available",
+     "With Ezy quick release, both sides or left only"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "629",
+     "src": "4e5212969a0e4.jpg",
+     "name": "Black",
+     "image": "images/mks/promenade-black.jpg"
+    },
+    {
+     "id": "630",
+     "src": "ade2b7881387d.jpg",
+     "name": "Titan",
+     "image": "images/mks/promenade-titan.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "esprit",
+   "name": "Esprit",
+   "desc": [
+    "An angular, modern take on the cage pedal. The cage is formed in one piece and bolted on, so it can be swapped with ordinary tools.",
+    "The body sits slightly further from the crank than on a Sylvan, which adds a little give on rough roads."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 68 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Spindle",
+     "Chromed chromoly"
+    ],
+    [
+     "Toe clips",
+     "Yes"
+    ],
+    [
+     "Also available",
+     "With Ezy Superior quick release"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "597",
+     "src": "180c207d66412.jpg",
+     "name": "Silver",
+     "image": "images/mks/esprit-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "cage",
+   "slug": "super-sylvan-gordito",
+   "name": "Super Sylvan Gordito",
+   "desc": [
+    "A tougher Gordito, made by MKS to an order from Crust Bikes. The name is South American Spanish for “little chubby one”, and it has the widest platform of any Sylvan.",
+    "On the Super version the side plates stand 1.5 mm taller for more grip on dirt, and carry an MKS × Crust engraving."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "About 94 × 85 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Spindle",
+     "Chromed chromoly"
+    ],
+    [
+     "Cage plates",
+     "Bolted, replaceable"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1266",
+     "src": "c5cbaea4e9b77.png",
+     "name": "Black",
+     "image": "images/mks/super-sylvan-gordito-black.jpg"
+    },
+    {
+     "id": "1265",
+     "src": "f322b3213a2f2.png",
+     "name": "Silver",
+     "image": "images/mks/super-sylvan-gordito-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "track",
+   "slug": "supreme",
+   "name": "Supreme",
+   "desc": [
+    "The top MKS track pedal. Two Japanese cartridge bearings in each pedal are set up with spacers in steps of 0.02 mm and assembled by hand by the factory’s most experienced workers.",
+    "A semi-hollow spindle takes the edge off the track, and triangular cut-outs stiffen the cage. Every pedal is engraved with the NJS mark."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "84 × 60 mm"
+    ],
+    [
+     "Weight",
+     "294 g per pair"
+    ],
+    [
+     "Bearings",
+     "2 sealed cartridges per pedal"
+    ],
+    [
+     "Approval",
+     "NJS, for Japanese keirin"
+    ],
+    [
+     "Sides",
+     "Single"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "639",
+     "src": "a76860336ec00.jpg",
+     "name": "Black",
+     "image": "images/mks/supreme-black.jpg"
+    },
+    {
+     "id": "640",
+     "src": "974161bf5ab8e.jpg",
+     "name": "Silver",
+     "image": "images/mks/supreme-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "track",
+   "slug": "royal-nuevo",
+   "name": "Royal Nuevo",
+   "desc": [
+    "An NJS-approved track pedal with polished cups and cones and high-precision balls. Where the Supreme uses cartridges, this one keeps the hand-adjusted bearing and refines it.",
+    "The short spindle flexes less and helps keep the pedal off the banking."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "84 × 60 mm"
+    ],
+    [
+     "Weight",
+     "297 g per pair"
+    ],
+    [
+     "Bearings",
+     "Polished cup and cone"
+    ],
+    [
+     "Approval",
+     "NJS, for Japanese keirin"
+    ],
+    [
+     "Cage plates",
+     "Replaceable"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "637",
+     "src": "d89ae3995ae78.jpg",
+     "name": "Satin Silver",
+     "image": "images/mks/royal-nuevo-satin-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "aurora-ezy-superior",
+   "name": "Aurora Ezy Superior",
+   "desc": [
+    "The wave-shaped Aurora with a patented quick-release spindle. The pedals come off and go back on in seconds, without tools.",
+    "Made for minivelos, folding bikes, and bikes that travel by train or car."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "92 × 95 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1261",
+     "src": "a108e0ddebc28.jpg",
+     "name": "Black",
+     "image": "images/mks/aurora-ezy-superior-black.jpg"
+    },
+    {
+     "id": "1262",
+     "src": "fd3f8f89e0dcb.jpg",
+     "name": "Silver",
+     "image": "images/mks/aurora-ezy-superior-silver.jpg"
+    },
+    {
+     "id": "1260",
+     "src": "2c8005301c52c.jpg",
+     "name": "Purple / Silver",
+     "image": "images/mks/aurora-ezy-superior-purple-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "allways-ezy-superior",
+   "name": "Allways Ezy Superior",
+   "desc": [
+    "Everything the Allways does, plus one more thing: it comes with you. Pull the ring on the adapter and the pedal leaves the crank.",
+    "The wide, thin platform, moulded lugs and replaceable stainless pins are unchanged."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "84 × 110 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "670",
+     "src": "1fa41b3b31b79.jpg",
+     "name": "Black",
+     "image": "images/mks/allways-ezy-superior-black.jpg"
+    },
+    {
+     "id": "671",
+     "src": "9fee60be5068a.jpg",
+     "name": "Silver",
+     "image": "images/mks/allways-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "pretzel-ezy-superior",
+   "name": "Pretzel Ezy Superior",
+   "desc": [
+    "The wide, pinned Pretzel on a quick-release spindle. Take the pedals off and the pins no longer scratch whatever is next to them in the car or the bag.",
+    "Eight steel pins per side, a concave profile and reflectors, as on the standard Pretzel."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 114 mm"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "672",
+     "src": "05690edc62c3b.jpg",
+     "name": "Black",
+     "image": "images/mks/pretzel-ezy-superior-black.jpg"
+    },
+    {
+     "id": "673",
+     "src": "ca61d7f60cc0c.jpg",
+     "name": "Silver",
+     "image": "images/mks/pretzel-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "gamma-ezy-superior",
+   "name": "Gamma Ezy Superior",
+   "desc": [
+    "The long, narrow Gamma with replaceable pins, on a quick-release spindle.",
+    "Pull the ring on the adapter and it comes off, so the pins stay clear of other luggage. Reflectors are fitted."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "78 × 118 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "674",
+     "src": "356a5c364fcef.jpg",
+     "name": "Black",
+     "image": "images/mks/gamma-ezy-superior-black.jpg"
+    },
+    {
+     "id": "675",
+     "src": "6b26e5a677406.jpg",
+     "name": "Silver",
+     "image": "images/mks/gamma-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "lambda-ezy-superior",
+   "name": "Lambda Ezy Superior",
+   "desc": [
+    "The Grip King, removable. Dimples hold trainers and boots without pins, and the 119 mm body supports the whole foot.",
+    "Taking the pedals with you is also a simple way to discourage theft in the city."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "78 × 119 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "676",
+     "src": "cd02081649fd5.jpg",
+     "name": "Black",
+     "image": "images/mks/lambda-ezy-superior-black.jpg"
+    },
+    {
+     "id": "677",
+     "src": "bf6cbf336938f.jpg",
+     "name": "Silver",
+     "image": "images/mks/lambda-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "sylvan-touring-next-ezy-superior",
+   "name": "Sylvan Touring Next Ezy Superior",
+   "desc": [
+    "The widest Sylvan, with sealed bearings, mirror chrome and quick release on both sides.",
+    "For touring riders who often fold, bag or load their bike."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 63 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "668",
+     "src": "b8d132d2113ed.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-touring-next-ezy-superior-black.jpg"
+    },
+    {
+     "id": "669",
+     "src": "87b358305e899.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-touring-next-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "sylvan-stream-next-ezy-superior",
+   "name": "Sylvan Stream Next Ezy Superior",
+   "desc": [
+    "The smallest Sylvan in its Next specification, with quick release on both sides.",
+    "The classic outline is untouched, and nothing sticks out once the pedals are off."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "79 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "662",
+     "src": "94e6c145d1980.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-stream-next-ezy-superior-black.jpg"
+    },
+    {
+     "id": "663",
+     "src": "de2af2c029f8a.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-stream-next-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "sylvan-road-next-ezy-superior",
+   "name": "Sylvan Road Next Ezy Superior",
+   "desc": [
+    "The road Sylvan rebuilt with sealed bearings and mirror chrome, and removable without tools.",
+    "The quill shape suits a classic road bike that also has to travel."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "99 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "666",
+     "src": "a0a0432f49d72.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-road-next-ezy-superior-black.jpg"
+    },
+    {
+     "id": "667",
+     "src": "2c4627a9543ce.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-road-next-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "sylvan-track-next-ezy-superior",
+   "name": "Sylvan Track Next Ezy Superior",
+   "desc": [
+    "The slim track Sylvan with sealed bearings, replaceable plates and mirror chrome, on a quick-release spindle.",
+    "For fixed-gear and track-style bikes that go in a bag or a car."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "80 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "664",
+     "src": "4a6a0b0597b78.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-track-next-ezy-superior-black.jpg"
+    },
+    {
+     "id": "665",
+     "src": "fa4faad91c95d.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-track-next-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "urban-platform-ezy-superior",
+   "name": "Urban Platform Ezy Superior",
+   "desc": [
+    "The Lyotard-inspired Urban Platform, made removable. Pull the ring on the adapter to take it off for the train, the car or the street.",
+    "MKS recommends pairing it with its stainless cage clips."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "80 × 69 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "660",
+     "src": "5f154bf27db4f.jpg",
+     "name": "Black",
+     "image": "images/mks/urban-platform-ezy-superior-black.jpg"
+    },
+    {
+     "id": "661",
+     "src": "79d71f418dc75.jpg",
+     "name": "Silver",
+     "image": "images/mks/urban-platform-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "esprit-ezy-superior",
+   "name": "Esprit Ezy Superior",
+   "desc": [
+    "The angular Esprit with a titanium-coloured cage and quick release on both sides.",
+    "The wide platform and bolted, replaceable cage are the same, and toe clips still fit."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 68 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "678",
+     "src": "6efd6ac5341ba.jpg",
+     "name": "Titan",
+     "image": "images/mks/esprit-ezy-superior-titan.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "touring-lite-ezy-superior",
+   "name": "Touring Lite Ezy Superior",
+   "desc": [
+    "A classic double-sided touring pedal with wave-shaped teeth that run in one direction and hold the shoe naturally.",
+    "You can replace the cage plates yourself."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "86 × 69 mm"
+    ],
+    [
+     "Weight",
+     "375 g per pair"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "659",
+     "src": "ed4df26c42b76.jpg",
+     "name": "Satin Silver",
+     "image": "images/mks/touring-lite-ezy-superior-satin-silver.jpg"
+    },
+    {
+     "id": "658",
+     "src": "d0124d242c332.jpg",
+     "name": "Black",
+     "image": "images/mks/touring-lite-ezy-superior-black.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "panamax-ezy-superior",
+   "name": "Panamax Ezy Superior",
+   "desc": [
+    "The widest resin pedal MKS makes. An elastomer sheet over the body grips trainers and everyday shoes.",
+    "Reflectors are fitted, and the pedals come off without tools."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "89 × 98 mm"
+    ],
+    [
+     "Weight",
+     "441 g per pair"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "656",
+     "src": "c60de7947c6f0.jpg",
+     "name": "Black",
+     "image": "images/mks/panamax-ezy-superior-black.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "sylvan-touring-next-one-side-ezy-superior",
+   "name": "Sylvan Touring Next One-side Ezy Superior",
+   "desc": [
+    "For folding bikes like the Brompton, where only the left pedal is in the way. The left comes off without tools, the right stays put.",
+    "Less weight, one adapter to look after, and the widest Sylvan platform for longer rides."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "94 × 63 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior on the left, fixed spindle on the right"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "548",
+     "src": "b8d132d2113ed.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-touring-next-ezy-superior-black.jpg"
+    },
+    {
+     "id": "547",
+     "src": "87b358305e899.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-touring-next-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "sylvan-stream-next-one-side-ezy-superior",
+   "name": "Sylvan Stream Next One-side Ezy Superior",
+   "desc": [
+    "Quick release on the left, a fixed spindle on the right, for bikes that fold like a Brompton.",
+    "The pedal is the compact Sylvan Stream Next, with sealed bearings, replaceable plates and mirror chrome."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "79 × 61 mm"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior on the left, fixed spindle on the right"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "546",
+     "src": "94e6c145d1980.jpg",
+     "name": "Black",
+     "image": "images/mks/sylvan-stream-next-ezy-superior-black.jpg"
+    },
+    {
+     "id": "545",
+     "src": "de2af2c029f8a.jpg",
+     "name": "Silver",
+     "image": "images/mks/sylvan-stream-next-ezy-superior-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "touring-lite-one-side-ezy-superior",
+   "name": "Touring Lite One-side Ezy Superior",
+   "desc": [
+    "The Touring Lite for Brompton-style folding bikes, with quick release on the left pedal only.",
+    "The bearing surfaces are polished by hand, so it turns more smoothly than a standard MKS cup and cone."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "86 × 69 mm"
+    ],
+    [
+     "Bearings",
+     "High-polish cup and cone"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior on the left, fixed spindle on the right"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "544",
+     "src": "d0124d242c332.jpg",
+     "name": "Black",
+     "image": "images/mks/touring-lite-ezy-superior-black.jpg"
+    },
+    {
+     "id": "543",
+     "src": "ed4df26c42b76.jpg",
+     "name": "Satin Silver",
+     "image": "images/mks/touring-lite-ezy-superior-satin-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "compact-ezy",
+   "name": "Compact Ezy",
+   "desc": [
+    "The lightest MKS pedal with quick release on both sides. Pull the collar on the adapter and the pedal comes away.",
+    "The one-piece machined body needs no maintenance."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "75 × 67 mm"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Quick release",
+     "Ezy, both pedals (stoppers required while riding)"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "654",
+     "src": "60d28e62c952c.jpg",
+     "name": "Black",
+     "image": "images/mks/compact-ezy-black.jpg"
+    },
+    {
+     "id": "655",
+     "src": "176e8dc902aca.jpg",
+     "name": "Grey",
+     "image": "images/mks/compact-ezy-grey.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "compact-one-side-ezy",
+   "name": "Compact One-side Ezy",
+   "desc": [
+    "Made with the Brompton in mind. When the bike is folded only the left pedal gets in the way, so only the left one comes off.",
+    "The fold is smaller, and the pedal no longer rubs the rear triangle."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "75 × 67 mm"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Quick release",
+     "Ezy on the left, fixed spindle on the right (stopper required while riding)"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1263",
+     "src": "88c40d840255d.jpg",
+     "name": "Black",
+     "image": "images/mks/compact-one-side-ezy-black.jpg"
+    },
+    {
+     "id": "1264",
+     "src": "4d91def263d9f.jpg",
+     "name": "Grey",
+     "image": "images/mks/compact-one-side-ezy-grey.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "promenade-ezy",
+   "name": "Promenade Ezy",
+   "desc": [
+    "The light, modern Promenade with quick release on both sides.",
+    "A popular choice on folding bikes and on bikes packed for the train. Toe clips fit."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "85 × 64 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy, both pedals (stoppers required while riding)"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "652",
+     "src": "3900424ad8b07.jpg",
+     "name": "Black",
+     "image": "images/mks/promenade-ezy-black.jpg"
+    },
+    {
+     "id": "653",
+     "src": "7787128a825de.jpg",
+     "name": "Titan",
+     "image": "images/mks/promenade-ezy-titan.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "promenade-one-side-ezy",
+   "name": "Promenade One-side Ezy",
+   "desc": [
+    "The Promenade for Brompton-style folding bikes, with quick release on the left pedal only.",
+    "A light cage pedal with bearings you can adjust by hand."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "85 × 64 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Quick release",
+     "Ezy on the left, fixed spindle on the right (stopper required while riding)"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "644",
+     "src": "3900424ad8b07.jpg",
+     "name": "Black",
+     "image": "images/mks/promenade-ezy-black.jpg"
+    },
+    {
+     "id": "645",
+     "src": "7787128a825de.jpg",
+     "name": "Titan",
+     "image": "images/mks/promenade-ezy-titan.jpg"
+    }
+   ]
+  },
+  {
+   "group": "ezy",
+   "slug": "cygma-ezy",
+   "name": "Cygma Ezy",
+   "desc": [
+    "A small flat pedal made from a single piece of aluminium, and one of the lightest in the MKS range.",
+    "A good upgrade for Brompton, Tern, Dahon and Birdy."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "73 × 64 mm"
+    ],
+    [
+     "Weight",
+     "310 g per pair"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Quick release",
+     "Ezy, both pedals (stoppers required while riding)"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "649",
+     "src": "0d7c703847a51.jpg",
+     "name": "Silver",
+     "image": "images/mks/cygma-ezy-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "folding",
+   "slug": "fd-7",
+   "name": "FD-7",
+   "desc": [
+    "The folding pedal riders turn to when they replace the original on a Brompton, Dahon or Tern. Press the button and turn to fold it. Step on it and it clicks open.",
+    "Folded, it is only 54 mm wide. Reflectors are fitted."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "91 × 67 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Folded width",
+     "54 mm"
+    ],
+    [
+     "Spindle",
+     "Chromoly"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "565",
+     "src": "819f52f03c3a5.jpg",
+     "name": "Black",
+     "image": "images/mks/fd-7-black.jpg"
+    },
+    {
+     "id": "566",
+     "src": "2b672cbdad639.jpg",
+     "name": "Silver",
+     "image": "images/mks/fd-7-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "folding",
+   "slug": "fd-7-wide",
+   "name": "FD-7 Wide",
+   "desc": [
+    "The largest folding pedal MKS has made. It keeps the proven FD-7 mechanism and stretches the platform to the size of an ordinary flat pedal.",
+    "Raised studs hold the shoe on rough or wet roads. Reflectors are fitted."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "92 × 110 mm"
+    ],
+    [
+     "Bearings",
+     "Cup and cone, adjustable by hand"
+    ],
+    [
+     "Spindle",
+     "Chromoly"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "563",
+     "src": "961ece76ddee6.jpg",
+     "name": "Black",
+     "image": "images/mks/fd-7-wide-black.jpg"
+    },
+    {
+     "id": "564",
+     "src": "87f365759b0c7.jpg",
+     "name": "Silver",
+     "image": "images/mks/fd-7-wide-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clipless",
+   "slug": "us-s",
+   "name": "US-S",
+   "desc": [
+    "A double-sided clipless pedal for SPD cleats. The binding is split in two, so it takes about half the usual force to get out, which is reassuring if you are new to clipless.",
+    "Fit the removable cage and it works with ordinary shoes too."
+   ],
+   "specs": [
+    [
+     "Platform",
+     "64 × 52 mm, or 69 × 84 mm with cage"
+    ],
+    [
+     "Weight",
+     "433 g per pair"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Cleats",
+     "SPD compatible"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "641",
+     "src": "10121f9f15703.jpg",
+     "name": "Silver",
+     "image": "images/mks/us-s-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clipless",
+   "slug": "us-s-ezy",
+   "name": "US-S Ezy",
+   "desc": [
+    "The SPD-compatible US-S on a removable spindle. Release tension has three steps, set with a 3 mm hex key.",
+    "Add the cover or cage to ride it in ordinary shoes. It uses the slimmer Ezy adapter to stay clear of the sole."
+   ],
+   "specs": [
+    [
+     "Cleats",
+     "SPD compatible"
+    ],
+    [
+     "Bearings",
+     "Sealed bearing and bushing"
+    ],
+    [
+     "Quick release",
+     "Ezy, both pedals (stoppers required while riding)"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "646",
+     "src": "8a7e7b40dadae.jpg",
+     "name": "Silver",
+     "image": "images/mks/us-s-ezy-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clipless",
+   "slug": "us-l",
+   "name": "US-L",
+   "desc": [
+    "A single-sided clipless pedal made for people using clipless for the first time. The split binding and three tension steps let you set it to release easily.",
+    "It takes its own US-L cleats as well as Look Keo cleats in 0 and 4.5 degrees."
+   ],
+   "specs": [
+    [
+     "Weight",
+     "290 g per pair"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Cleats",
+     "US-L, Look Keo 0° and 4.5°"
+    ],
+    [
+     "Body",
+     "Reinforced resin"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "608",
+     "src": "3a9c9bac2c5e3.jpg",
+     "name": "Black",
+     "image": "images/mks/us-l-black.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clipless",
+   "slug": "us-l-ezy-superior",
+   "name": "US-L Ezy Superior",
+   "desc": [
+    "The beginner-friendly US-L with quick release on both sides, for folding bikes and train travel.",
+    "Same split binding, three tension steps and choice of cleats."
+   ],
+   "specs": [
+    [
+     "Weight",
+     "345 g per pair"
+    ],
+    [
+     "Bearings",
+     "Triple-sealed cartridge"
+    ],
+    [
+     "Cleats",
+     "US-L, Look Keo 0° and 4.5°"
+    ],
+    [
+     "Quick release",
+     "Ezy Superior, both pedals"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "657",
+     "src": "f9c7c23c3e542.jpg",
+     "name": "Black",
+     "image": "images/mks/us-l-ezy-superior-black.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clips",
+   "slug": "cage-clip",
+   "name": "Cage Clip",
+   "desc": [
+    "A full-size toe clip bent from stainless wire and welded by hand. It gives the hold of a classic clip and strap, but is lighter and far less visible than a plate clip.",
+    "The round wire has no edges to mark your shoes, and there is little for mud to stick to."
+   ],
+   "specs": [
+    [
+     "Material",
+     "Stainless steel wire"
+    ],
+    [
+     "Sizes",
+     "M, L"
+    ],
+    [
+     "Fits",
+     "Sylvan, Promenade, BM-7 and other MKS pedals with toe clip holes"
+    ],
+    [
+     "Included",
+     "Mounting bolts and hex key"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "550",
+     "src": "de3a17c50f089.png",
+     "name": "Silver",
+     "image": "images/mks/cage-clip-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clips",
+   "slug": "cage-clip-half",
+   "name": "Cage Clip Half",
+   "desc": [
+    "The shorter version of the Cage Clip, for a little help without a strap. Bent from stainless wire and welded by hand.",
+    "Light, open and at home on touring and city bikes."
+   ],
+   "specs": [
+    [
+     "Material",
+     "Stainless steel wire"
+    ],
+    [
+     "Sizes",
+     "M, L"
+    ],
+    [
+     "Fits",
+     "Sylvan, Promenade, BM-7 and other MKS pedals with toe clip holes"
+    ],
+    [
+     "Included",
+     "Mounting bolts and hex key"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "549",
+     "src": "e2d938a89acc2.png",
+     "name": "Silver",
+     "image": "images/mks/cage-clip-half-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clips",
+   "slug": "half-clip-deep-leather",
+   "name": "Half Clip Deep Leather",
+   "desc": [
+    "A casual toe clip with extra depth for thick-soled trainers. A stitched leather cover protects the front of your shoe.",
+    "It works without a strap, so the foot slips in and out at every red light."
+   ],
+   "specs": [
+    [
+     "Material",
+     "Chromed steel, leather cover"
+    ],
+    [
+     "Size",
+     "One size"
+    ],
+    [
+     "Included",
+     "Mounting bolts"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "551",
+     "src": "bee6bbeb5db58.png",
+     "name": "Black",
+     "image": "images/mks/half-clip-deep-leather-black.jpg"
+    },
+    {
+     "id": "552",
+     "src": "155a52bbbddb3.png",
+     "name": "Brown",
+     "image": "images/mks/half-clip-deep-leather-brown.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clips",
+   "slug": "toe-clip-alloy",
+   "name": "Toe Clip Alloy",
+   "desc": [
+    "The NJS-approved aluminium toe clip that keirin racers in Japan use. Tighten the strap and foot and pedal move as one.",
+    "Pressed from sheet, it is clearly lighter than the steel version. It fits MKS and other standard pedals."
+   ],
+   "specs": [
+    [
+     "Material",
+     "Aluminium"
+    ],
+    [
+     "Sizes",
+     "S, M, L"
+    ],
+    [
+     "Approval",
+     "NJS, for Japanese keirin"
+    ],
+    [
+     "Included",
+     "Mounting bolts and hex key"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "553",
+     "src": "cc5e76104194f.png",
+     "name": "Alloy",
+     "image": "images/mks/toe-clip-alloy-alloy.jpg"
+    }
+   ]
+  },
+  {
+   "group": "clips",
+   "slug": "fit-alpha-spirits",
+   "name": "Fit-α Spirits",
+   "desc": [
+    "A classic toe strap cut from a single layer of buffalo leather, with a stainless buckle that won’t rust.",
+    "Three colours, to match a leather saddle or bar grips."
+   ],
+   "specs": [
+    [
+     "Material",
+     "Buffalo leather, stainless buckle"
+    ],
+    [
+     "Size",
+     "400 × 12.5 mm"
+    ],
+    [
+     "Colours",
+     "Black, brown, white"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "554",
+     "src": "a16204fb56063.jpeg",
+     "name": "Leather",
+     "image": "images/mks/fit-alpha-spirits-leather.jpg"
+    }
+   ]
+  },
+  {
+   "group": "tools",
+   "slug": "ezy-superior-adapter",
+   "name": "Ezy Superior Adapter",
+   "desc": [
+    "A second pair of crank adapters for Ezy Superior pedals. Fit them to another bike and move one set of pedals between the two."
+   ],
+   "specs": [
+    [
+     "Contents",
+     "Left and right adapters, 2 crank spacers"
+    ],
+    [
+     "Fits",
+     "Ezy Superior pedals only"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "558",
+     "src": "63b94c52e4fad.png",
+     "name": "Silver",
+     "image": "images/mks/ezy-superior-adapter-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "tools",
+   "slug": "ezy-adapter-set",
+   "name": "Ezy Adapter Set",
+   "desc": [
+    "A second pair of crank adapters for the original Ezy pedals, so one set of pedals can serve several bikes."
+   ],
+   "specs": [
+    [
+     "Contents",
+     "Left and right adapters, 2 stoppers, 2 crank spacers"
+    ],
+    [
+     "Weight",
+     "About 82 g per pair of adapters"
+    ],
+    [
+     "Fits",
+     "Original Ezy pedals only"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "557",
+     "src": "8c439396246e7.png",
+     "name": "Silver",
+     "image": "images/mks/ezy-adapter-set-silver.jpg"
+    }
+   ]
+  },
+  {
+   "group": "tools",
+   "slug": "ezy-stopper",
+   "name": "Ezy Stopper",
+   "desc": [
+    "The clip that locks an original Ezy pedal in place while you ride. Ezy pedals need their stoppers every time, so it is worth keeping spares."
+   ],
+   "specs": [
+    [
+     "Fits",
+     "Original Ezy pedals, not Ezy Superior"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "556",
+     "src": "79eb9caae509f.png",
+     "name": "Standard",
+     "image": "images/mks/ezy-stopper-standard.jpg"
+    }
+   ]
+  },
+  {
+   "group": "tools",
+   "slug": "pedal-spanner-pt-1",
+   "name": "Pedal Spanner PT-1",
+   "desc": [
+    "A workshop spanner for standard, Ezy and Ezy Superior pedals. It has two 15 mm jaws, one 4.5 mm thick and one 3.5 mm.",
+    "The jaws are set at different angles, so you can flip it to suit the crank position."
+   ],
+   "specs": [
+    [
+     "Length",
+     "350 mm"
+    ],
+    [
+     "Weight",
+     "368 g"
+    ],
+    [
+     "Jaws",
+     "15 mm, 4.5 and 3.5 mm thick"
+    ],
+    [
+     "Angles",
+     "22.5° and 67.5°"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1257",
+     "src": "c62c48667f8ad.jpeg",
+     "name": "Steel",
+     "image": "images/mks/pedal-spanner-pt-1-steel.jpg"
+    }
+   ]
+  },
+  {
+   "group": "tools",
+   "slug": "touring-spanner-pt-2",
+   "name": "Touring Spanner PT-2",
+   "desc": [
+    "A thin spanner to carry with you, made for fitting Ezy and Ezy Superior adapters. The 3.2 mm jaw reaches the narrow gap between crank and adapter.",
+    "The other end tightens toe clip bolts."
+   ],
+   "specs": [
+    [
+     "Length",
+     "179 mm"
+    ],
+    [
+     "Weight",
+     "78 g"
+    ],
+    [
+     "Jaws",
+     "15 mm (3.2 mm thick) and 8 mm"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1258",
+     "src": "f672fd73c0675.jpeg",
+     "name": "Steel",
+     "image": "images/mks/touring-spanner-pt-2-steel.jpg"
+    }
+   ]
+  },
+  {
+   "group": "tools",
+   "slug": "cap-spanner",
+   "name": "Cap Spanner",
+   "desc": [
+    "The right tool for the aluminium dust caps on Sylvan pedals. Use it when you adjust the bearings or renew the grease, and the caps stay unmarked."
+   ],
+   "specs": [
+    [
+     "Size",
+     "108 mm long, 2 mm thick"
+    ],
+    [
+     "Fits",
+     "Sylvan series, not Sylvan Next"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1256",
+     "src": "5ba181645646f.jpg",
+     "name": "Steel",
+     "image": "images/mks/cap-spanner-steel.jpg"
+    }
+   ]
+  },
+  {
+   "group": "outdoor",
+   "slug": "solow-table",
+   "name": "Sylvan Works Solow Table",
+   "desc": [
+    "A low table for one, from MKS’s outdoor line. Six laser-cut aluminium panels slot together in seconds, with no tools or screws.",
+    "Packed, it is half the size of an A4 sheet and slides into a frame bag. The edges are turned up so nothing rolls off, and a hot pan can go straight on top."
+   ],
+   "specs": [
+    [
+     "Table top",
+     "285 × 203 mm, about 10 cm high"
+    ],
+    [
+     "Packed",
+     "288 × 104 × 4.5 mm"
+    ],
+    [
+     "Weight",
+     "218 g"
+    ],
+    [
+     "Included",
+     "2 silicone bands"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1142",
+     "src": "98b1be5c59b14.png",
+     "name": "Silver",
+     "image": "images/mks/solow-table-silver.jpg"
+    },
+    {
+     "id": "1143",
+     "src": "95a013c42f525.png",
+     "name": "Black",
+     "image": "images/mks/solow-table-black.jpg"
+    },
+    {
+     "id": "1144",
+     "src": "8dc8d4c44ac58.png",
+     "name": "Bronze",
+     "image": "images/mks/solow-table-bronze.jpg"
+    }
+   ]
+  },
+  {
+   "group": "outdoor",
+   "slug": "grippin-gator",
+   "name": "Sylvan Works Grippin’ Gator",
+   "desc": [
+    "Tongs for campfires and barbecues, made with the pressing and casting skills behind the Sylvan pedal. Teeth like a crocodile’s keep hold of logs and charcoal.",
+    "Folded, the blades disappear into the handle. The construction is simple and every part can be replaced."
+   ],
+   "specs": [
+    [
+     "Length",
+     "164 mm folded, 300 mm extended"
+    ],
+    [
+     "Weight",
+     "98 g"
+    ],
+    [
+     "Material",
+     "Stainless blades, die-cast aluminium handle"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1145",
+     "src": "ca17f06260234.png",
+     "name": "Black",
+     "image": "images/mks/grippin-gator-black.jpg"
+    }
+   ]
+  },
+  {
+   "group": "outdoor",
+   "slug": "sylvan-cargo-cage",
+   "name": "Sylvan Works Sylvan Cargo Cage",
+   "desc": [
+    "A cargo cage pressed like the cage of a Sylvan pedal. It weighs 45 g and carries up to 4 kg.",
+    "An L-shaped base plate supports bottles and fuel canisters from below. Take it off to strap on tent poles, mats or fishing rods."
+   ],
+   "specs": [
+    [
+     "Weight",
+     "45 g without base plate"
+    ],
+    [
+     "Load",
+     "Up to 4 kg"
+    ],
+    [
+     "Mounts",
+     "Fork eyelets, 2-bolt and 3-bolt mounts"
+    ]
+   ],
+   "colours": [
+    {
+     "id": "1253",
+     "src": "84a9ad4c70b1e.png",
+     "name": "Silver",
+     "image": "images/mks/sylvan-cargo-cage-silver.jpg"
+    },
+    {
+     "id": "1254",
+     "src": "59f7458d990a9.png",
+     "name": "Black",
+     "image": "images/mks/sylvan-cargo-cage-black.jpg"
+    },
+    {
+     "id": "1255",
+     "src": "09129798050f8.png",
+     "name": "Burgundy",
+     "image": "images/mks/sylvan-cargo-cage-burgundy.jpg"
+    }
+   ]
+  }
+ ]
+}
