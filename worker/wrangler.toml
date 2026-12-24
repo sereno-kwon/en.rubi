@@ -1,0 +1,9 @@
+name = "en-shop"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+# 비밀값은 여기에 적지 않습니다. 아래 두 개는 Cloudflare 화면에서 Secret으로 입력합니다.
+#   PAYPAL_CLIENT_ID, PAYPAL_SECRET
+[vars]
+SITE = "https://en.rubiworkshop.com"
+PAYPAL_ENV = "sandbox"   # 실제 결제로 바꿀 때 live
